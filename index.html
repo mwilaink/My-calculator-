@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <title>calculator</title>
+</head>
+
+<body>
+  <div class="container">
+    
+    <p id="output">__:__:__
+    </p>
+
+  </div>
+  <div class="box">
+    <button onclick="clearAll()">C</button>
+  <button onclick="insertvalue('×')"> ×
+  </button>
+  <button onclick="insertvalue('/')"> ÷
+  </button>
+  <button onclick="deleteLast()">⌫</button>
+  </div>
+  <div class="box">
+  <button onclick="insertvalue(7)">
+    7
+  </button>
+  <button onclick="insertvalue(8)">
+    8
+  </button>
+  <button onclick="insertvalue(9)">
+    9
+  </button>
+  <button onclick="insertvalue('-')"> -
+  </button>
+  </div>
+  <div class="box">
+  <button onclick="insertvalue(4)">
+    4
+  </button>
+  <button onclick="insertvalue(5)">
+    5
+  </button>
+  <button onclick="insertvalue(6)">
+    6
+  </button>
+   <button onclick="insertvalue('+')">+
+   </button>
+  </div>
+  <div class="box">
+  <button onclick="insertvalue(1)">1</button>
+  <button onclick="insertvalue(2)">
+    2
+  </button>
+  <button onclick="insertvalue(3)">
+    3
+  </button>
+ <button onclick="addtext()">
+   H
+ </button>
+  </div>
+  <div class="box">
+  <button onclick="clearAll()">
+    M
+  </button>
+  <button onclick="insertvalue(0)">
+    0
+  </button>
+  <button onclick="insertvalue('.')">
+    .
+  </button>
+  <button onclick="calculate()">
+    =
+  </button>
+  </div>
+  <script src="function.js">
+  </script>
+</body>
+
+</html>
